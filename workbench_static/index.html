@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>OpenLab · Local Workbench</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="logomark" aria-hidden="true">O<span>↗</span></div><div><strong>openlab<span class="accent">.</span></strong><div class="small">TOOLKIT / WORKBENCH</div></div></div>
+    <div class="privacy"><span class="live-dot"></span> Local only <span class="privacy-extra">· No account required</span></div>
+  </header>
+  <div class="shell">
+    <aside class="navpane">
+      <div class="navhead"><p class="eyebrow">YOUR WORKSPACE</p><label for="search">Find a tool</label><input id="search" type="search" placeholder="Search tools..." autocomplete="off"></div>
+      <nav id="tools" aria-label="Available tools"><p class="muted">Loading catalog…</p></nav>
+      <div class="navfoot"><span class="lock">●</span> Offline by design<br><span class="muted">Inputs are processed temporarily.</span></div>
+    </aside>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">LOCAL UTILITIES / OPEN SOURCE</p>
+        <h1>Small tools.<br><span class="accent">Real work.</span></h1>
+        <p>Run a practical toolkit without uploading your files. Pick a tool, paste or load text, then inspect the real CLI result.</p>
+      </section>
+      <section class="work-card" aria-labelledby="tool-title">
+        <div class="tool-header"><div id="tool-icon" class="tool-icon">—</div><div><p id="tool-group" class="eyebrow">SELECT A TOOL</p><h2 id="tool-title">Workbench</h2><p id="tool-description" class="muted">Loading local utilities…</p></div></div>
+        <div class="grid">
+          <div class="input-panel">
+            <div class="panel-top"><span class="section-label">01 / INPUT</span><button id="reset" class="ghost" type="button" disabled>Restore example</button></div>
+            <form id="form"><div id="fields"></div><button id="run" class="run" type="submit" disabled>Run locally <span>→</span></button></form>
+            <p class="hint">UTF-8 text, up to 128 KiB per field. No files are kept by the server after processing.</p>
+          </div>
+          <div class="result-panel">
+            <div class="panel-top"><span class="section-label">02 / RESULT</span><span id="status" role="status" class="status">Ready</span></div>
+            <div id="empty" class="empty"><div class="empty-icon">›_</div><strong>Awaiting input</strong><p>Results, diagnostics and downloads appear here after running a tool.</p></div>
+            <div id="result" hidden>
+              <div class="output-head"><span>Output</span><button id="copy" class="ghost" type="button">Copy</button><button id="save-output" class="ghost" type="button">Save .txt</button></div>
+              <pre id="stdout" dir="auto" tabindex="0"></pre>
+              <div id="diagnostics" hidden><div class="output-head">Diagnostics</div><pre id="stderr" dir="auto" tabindex="0"></pre></div>
+              <div id="artifact" class="download" hidden><div><strong id="artifact-name"></strong><p class="muted">Generated local file</p></div><button id="download" class="run" type="button">Download ↓</button></div>
+            </div>
+            <p id="error" class="error" role="alert" hidden></p>
+          </div>
+        </div>
+      </section>
+      <footer>OpenLab Toolkit · Local browser interface for the actual Python CLI tools. Outputs are diagnostic aids, not guarantees.</footer>
+    </main>
+  </div>
+</body>
+</html>

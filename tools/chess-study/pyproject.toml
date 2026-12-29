@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chessstudy-local"
+version = "0.1.0"
+description = "Local PGN metadata, opening-prefix statistics, and move-recall cards"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Games/Entertainment :: Board Games",
+]
+
+[project.scripts]
+chessstudy = "chessstudy.__main__:main"
+
+[tool.setuptools]
+packages = ["chessstudy"]

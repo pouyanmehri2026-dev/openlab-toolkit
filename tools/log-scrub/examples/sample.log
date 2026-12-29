@@ -1,0 +1,4 @@
+2027-01-03 INFO contact demo@example.invalid host=192.0.2.17
+2027-01-03 INFO server=[2001:db8::23] port=443
+2027-01-03 WARN token="synthetic-test-secret" status=denied
+2027-01-03 WARN Authorization: Bearer synthetic_demo_only_123

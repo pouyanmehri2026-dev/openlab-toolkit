@@ -1,0 +1,4 @@
+id,title,start,end,timezone,location,description
+math-01,Math workshop,2027-01-11T09:00,2027-01-11T10:00,Europe/Berlin,Room 12,"Bring pencils; paper, too."
+science-01,Science lab,2027-01-11T09:45,2027-01-11T11:00,Europe/Berlin,Lab A,Overlap demonstration
+language-01,تمرین زبان,2027-01-12T14:00,2027-01-12T15:00,Asia/Tehran,Room 4,Unicode example

@@ -1,0 +1,6 @@
+{
+  "server": {"port": 8080, "host": "localhost"},
+  "integrations": {"api_key": "synthetic-test-key-a"},
+  "features": ["search", "export"],
+  "debug": true
+}

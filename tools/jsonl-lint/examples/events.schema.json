@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {"type": "integer"},
+    "event": {"type": "string"},
+    "meta": {"type": "object", "properties": {"ok": {"type": "boolean"}}, "required": ["ok"]}
+  },
+  "required": ["id", "event", "meta"],
+  "additionalProperties": false
+}

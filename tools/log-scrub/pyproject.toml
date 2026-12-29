@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-scrub"
+version = "1.0.0"
+description = "Local opt-in redaction of text logs"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+log-scrub = "log_scrub:main"
+
+[tool.setuptools]
+py-modules = ["log_scrub"]

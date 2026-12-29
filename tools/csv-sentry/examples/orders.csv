@@ -1,0 +1,5 @@
+id,quantity,created,paid
+A-01,3,2026-01-03,true
+A-02,4,2026-01-04,false
+A-03,two,2026-02-31,true
+A-04,,2026-02-01,false

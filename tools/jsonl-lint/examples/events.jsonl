@@ -1,0 +1,5 @@
+{"id":1,"event":"start","meta":{"ok":true}}
+
+{"id":2,"event":"complete","meta":{"ok":false}}
+{"id":
+{"id":"three","event":"stop","meta":{"ok":true}}

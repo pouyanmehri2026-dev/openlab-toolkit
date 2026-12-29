@@ -1,0 +1,7 @@
+features = ["search", "export", "sync"]
+debug = false
+[server]
+port = 9090
+host = "localhost"
+[integrations]
+api_key = "synthetic-test-key-b"
